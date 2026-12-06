@@ -313,6 +313,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 ### Utilities
 
+* [xgbtxy/ap](https://github.com/xgbtxy/ap) — Single-binary CLI and 37-tool stdio MCP server (`io.github.xgbtxy/ap`) for AI coding agents: Tree-sitter AST code navigation, hashline/AST patching, SQLite FTS5 log compression, 50-slot WAL undo, headless CDP browser QA, and Win32 Job Object sandboxing. [![CI](https://github.com/xgbtxy/ap/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xgbtxy/ap/actions/workflows/ci.yml)
 * [brycx/checkpwn](https://github.com/brycx/checkpwn) — A Have I Been Pwned (HIBP) command-line utility tool that lets you easily check for compromised accounts and passwords.
 * [evansmurithi/cloak](https://github.com/evansmurithi/cloak) — A Command Line OTP (One Time Password) Authenticator application. [<img src="https://api.travis-ci.com/evansmurithi/cloak.svg?branch=master">](https://travis-ci.com/evansmurithi/cloak) [<img src="https://ci.appveyor.com/api/projects/status/9mlfpfru3ng4c689/branch/master?svg=true">](https://ci.appveyor.com/project/evansmurithi/cloak)
 * [arthrp/consoletimer](https://github.com/arthrp/consoleTimer) - Simple timer for your terminal. [<img src="https://api.travis-ci.org/arthrp/consoleTimer.svg?branch=master">](https://travis-ci.org/arthrp/consoleTimer)
