@@ -299,6 +299,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [gchp/iota](https://github.com/gchp/iota) — A simple text editor [<img src="https://api.travis-ci.org/gchp/iota.svg?branch=master">](https://travis-ci.org/gchp/iota)
 * [lapce/lapce](https://github.com/lapce/lapce) — A fast, extensible code editor written in Rust.
 * [mathall/rim](https://github.com/mathall/rim) — Vim-like text editor written in Rust [<img src="https://api.travis-ci.org/mathall/rim.svg?branch=master">](https://travis-ci.org/mathall/rim)
+* [Vallic/Devixar](https://github.com/Vallic/Devixar) — A fast, native code editor built on GPUI, with a JetBrains-style layout and keymap, LSP, Git, debugger and terminal tabs. [<img src="https://github.com/Vallic/Devixar/actions/workflows/ci.yml/badge.svg?branch=develop">](https://github.com/Vallic/Devixar/actions/workflows/ci.yml)
 
 ### Text processing
 
