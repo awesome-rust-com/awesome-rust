@@ -244,6 +244,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [BenSchZA/pier](https://github.com/BenSchZA/pier) — A central repository to manage (add, search metadata, etc.) all your one-liners, scripts, tools, and CLIs [<img src="https://api.travis-ci.com/BenSchZA/pier.svg?branch=master">](https://travis-ci.com/BenSchZA/pier)
 * [NeoPanic/Glim](https://github.com/NeoPanic/Glim) — A macOS file viewer built with Rust and GPUI Kit for Markdown, PDFs, images, JSON, CSV and source code in one workspace
 * [koruworks/mono](https://github.com/koruworks/mono) - Koru, a local-first workspace for notes, docs and files with a native Rust UI (not Electron) that stores notes in a local database, for Windows and macOS
+* [rivetsoft/apps](https://github.com/rivetsoft/apps) — Linux desktop apps built with egui: a file manager, code editor, notes app and terminal, plus a shell and compositor in pre-release.
 
 ### Security tools
 
