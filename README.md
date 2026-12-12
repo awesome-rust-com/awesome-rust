@@ -279,6 +279,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [mitnk/cicada](https://github.com/mitnk/cicada) — A bash-like Unix shell [<img src="https://api.travis-ci.org/mitnk/cicada.svg?branch=master">](https://travis-ci.org/mitnk/cicada)
 * [mmstick/fontfinder](https://github.com/mmstick/fontfinder) — GTK3 application for previewing and installing Google's fonts
 * [mmstick/tv-renamer](https://github.com/mmstick/tv-renamer) — A tv series renaming application with an optional GTK3 frontend. [<img src="https://api.travis-ci.org/mmstick/tv-renamer.svg?branch=master">](https://travis-ci.org/mmstick/tv-renamer)
+* [MouseDrive/MouseDrive](https://github.com/MouseDrive/MouseDrive) — Mouse steering for sim racing: turns your mouse and keyboard into a virtual wheel and pedals (vJoy on Windows, uinput on Linux)
 * [netscanner](https://github.com/Chleba/netscanner) - TUI Network Scanner
 * [nushell/nushell](https://github.com/nushell/nushell) — A multiplatform, data oriented shell and a scripting language
 * [Peltoche/lsd](https://github.com/Peltoche/lsd) — An ls with a lot of pretty colors and awesome icons [<img src="https://api.travis-ci.org/Peltoche/lsd.svg?branch=master">](https://travis-ci.org/Peltoche/lsd)
