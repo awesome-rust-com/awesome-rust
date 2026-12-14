@@ -247,7 +247,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 ### Security tools
 
-* [getnyx/nyx](https://github.com/getnyx/nyx) [[nyx-scanner](https://crates.io/crates/nyx-scanner)] — Local-first security scanner with cross-file taint tracking for Rust and other languages, plus browser-based triage. [![CI](https://github.com/getnyx/nyx/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/getnyx/nyx/actions/workflows/ci.yml)
+* [getnyx/nyx](https://github.com/getnyx/nyx) [[nyx-scanner](https://crates.io/crates/nyx-scanner)] — Local-first security scanner for Rust and other languages, with cross-file taint tracking, sandboxed runtime verification of eligible findings, and browser-based triage. [![CI](https://github.com/getnyx/nyx/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/getnyx/nyx/actions/workflows/ci.yml)
 * [kpcyrd/badtouch](https://github.com/kpcyrd/badtouch) — A scriptable network authentication cracker [<img src="https://api.travis-ci.org/kpcyrd/badtouch.svg?branch=master">](https://travis-ci.org/kpcyrd/badtouch)
 * [replydev/cotp](https://github.com/replydev/cotp) - Trustworthy, encrypted, command-line TOTP/HOTP authenticator app with import functionality. [![Actions Status](https://github.com/replydev/cotp/workflows/Build/badge.svg)](https://github.com/replydev/cotp/actions)
 * [kpcyrd/sniffglue](https://github.com/kpcyrd/sniffglue) — A secure multithreaded packet sniffer [<img src="https://api.travis-ci.org/kpcyrd/sniffglue.svg?branch=master">](https://travis-ci.org/kpcyrd/sniffglue)
