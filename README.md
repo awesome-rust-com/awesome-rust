@@ -254,6 +254,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [elicpeter/nyx](https://crates.io/crates/nyx-scanner) — Local-first security scanner with browser UI. Cross-language taint analysis, flow visualiser, and offline triage. No cloud, no account. [<img src="https://img.shields.io/github/actions/workflow/status/elicpeter/nyx/ci.yml?branch=master">](https://github.com/elicpeter/nyx/actions)
 * [Ockam](https://github.com/ockam-network/ockam) — A suite of tools, programming libraries and infrastructure that make it easy to build devices that communicate securely, privately and trustfully with cloud services and other devices. [<img src="https://github.com/ockam-network/ockam/workflows/Continuous%20Integration/badge.svg">](https://github.com/ockam-network/ockam/actions?query=workflow%3A%22Continuous+Integration%22)
 * [RustNet](https://github.com/domcyrus/rustnet) - A cross platform real time network monitoring tool. [![Build Status](https://github.com/domcyrus/rustnet/workflows/Rust/badge.svg)](https://github.com/domcyrus/rustnet/actions)
+* [madireis/shipcheck](https://github.com/madireis/shipcheck) — Zero-dependency Rust pre-deployment security scanner and stdio MCP server with 15 rules for Next.js, Supabase, Firebase, Stripe, and FastAPI apps. [![CI](https://github.com/madireis/shipcheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/madireis/shipcheck/actions/workflows/ci.yml)
 
 ### System tools
 
