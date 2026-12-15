@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Submit a project for free
+    url: https://github.com/awesome-rust-com/awesome-rust/blob/master/CONTRIBUTING.md
+    about: Read the selection criteria and submit a pull request.
+  - name: Optional website sponsorship
+    url: https://awesome-rust.com/sponsor?ref=github-issue
+    about: Ask about a labeled sponsor spot. This does not affect review or acceptance.

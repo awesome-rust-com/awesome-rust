@@ -37,6 +37,10 @@ Include the following information when adding or restoring a project:
 
 For removals or moves, state the reason and preserve useful historical or migration context. A project can be useful and high quality while falling outside this list's language-share scope.
 
+## Optional website sponsorship
+
+Submitting a project and receiving an editorial review are free. Sponsorship has no effect on review order, acceptance, or ranking. For a separately labeled placement on the website, see [sponsorship options](https://awesome-rust.com/sponsor?ref=github-guide). Keep payment details out of public issues and pull requests.
+
 ## Running the checks
 
 CI uses Python 3.12. Run the catalog checks and regression tests locally with the following commands.
