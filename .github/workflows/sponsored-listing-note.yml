@@ -1,0 +1,50 @@
+name: Sponsored listing note
+
+on:
+  pull_request_target:
+    types: [opened, ready_for_review]
+
+permissions: {}
+
+concurrency:
+  group: sponsored-listing-note-${{ github.repository }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  contributor-note:
+    if: github.event.pull_request.draft == false && github.event.pull_request.user.type == 'User'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      pull-requests: write
+    steps:
+      # Read event data and post a fixed message. No checkout or contributor code runs.
+      - name: Share the optional listing if the PR template omitted it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if jq -e '(.pull_request.body // "") | contains("https://awesome-rust.com/submit?ref=github-pr")' "$GITHUB_EVENT_PATH" >/dev/null; then
+            exit 0
+          fi
+
+          pr_number="$(jq -er '.pull_request.number' "$GITHUB_EVENT_PATH")"
+          comments_endpoint="repos/$GITHUB_REPOSITORY/issues/$pr_number/comments"
+          existing="$(gh api --paginate "$comments_endpoint" --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | contains("<!-- awesome-rust-sponsored-listing-note -->"))) | .id')"
+          if [[ -n "$existing" ]]; then
+            exit 0
+          fi
+
+          message_file="$(mktemp)"
+          trap 'rm -f -- "$message_file"' EXIT
+          cat > "$message_file" <<'MESSAGE'
+          <!-- awesome-rust-sponsored-listing-note -->
+          Thanks for contributing to Awesome Rust! GitHub submission and review are free.
+
+          If you're promoting a Rust project, you can get a shareable project page and a sponsored category listing on our website for **US$9.90 once**. We review each submission and issue a full refund if we decline it. Sponsorship has no effect on GitHub review or acceptance.
+
+          [See the sponsored listing option](https://awesome-rust.com/submit?ref=github-pr-welcome)
+          MESSAGE
+          gh api --method POST "$comments_endpoint" -F "body=@$message_file" --jq '.html_url'

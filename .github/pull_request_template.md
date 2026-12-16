@@ -1,7 +1,5 @@
 <!--
 For additions, follow CONTRIBUTING.md. For fixes or removals, replace this template with a short explanation.
-Submission and review are free. An optional sponsored website listing costs US$9.90 once. It does not affect GitHub review or ranking.
-https://awesome-rust.com/submit?ref=github-pr
 -->
 
 ## What changed?
@@ -14,3 +12,7 @@ https://awesome-rust.com/submit?ref=github-pr
 - Maintenance status
 - Installation instructions or working example
 - Why this entry is distinct
+
+---
+
+Optional for project authors: [Get a shareable project page and a sponsored category listing](https://awesome-rust.com/submit?ref=github-pr) for **US$9.90 once**, with a full refund if declined. GitHub submission and review are free.

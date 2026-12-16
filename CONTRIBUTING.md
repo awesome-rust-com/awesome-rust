@@ -39,7 +39,11 @@ For removals or moves, state the reason and preserve useful historical or migrat
 
 ## Optional website sponsorship
 
-Submitting a project and receiving an editorial review are free. Sponsorship has no effect on review order, acceptance, or ranking. A [sponsored project page and category listing on the website (US$9.90 once)](https://awesome-rust.com/submit?ref=github-guide) is available separately. Declined paid submissions receive a full refund. Keep payment details out of public issues and pull requests.
+GitHub submissions and editorial review are free. Sponsorship has no effect on review order, acceptance or ranking.
+
+A [sponsored project page and category listing](https://awesome-rust.com/submit?ref=github-guide) costs US$9.90 once. The page gives you a shareable URL, a project description and direct links to your repository and official website when available. Declined paid submissions receive a full refund.
+
+For a launch or release, [check availability for the directory spotlight](https://awesome-rust.com/sponsor?ref=github-guide). It costs US$9.90 for seven days above the directory search box. Keep payment details out of public issues and pull requests.
 
 ## Running the checks
 
