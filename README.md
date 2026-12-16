@@ -9,6 +9,8 @@ Projects are selected using our [curation criteria](CURATION.md). See also [rela
 
 Please take a quick gander at the [contribution guidelines](https://github.com/awesome-rust-com/awesome-rust/blob/master/CONTRIBUTING.md) first. Thanks to all [contributors](https://github.com/awesome-rust-com/awesome-rust/graphs/contributors); you rock!
 
+GitHub submissions are free. An optional [sponsored project page on Awesome Rust](https://awesome-rust.com/submit?ref=github-readme) costs US$9.90 once and does not influence editorial decisions.
+
 ## Table of contents
 
 * [Applications](#applications)

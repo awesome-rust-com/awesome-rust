@@ -39,7 +39,7 @@ For removals or moves, state the reason and preserve useful historical or migrat
 
 ## Optional website sponsorship
 
-Submitting a project and receiving an editorial review are free. Sponsorship has no effect on review order, acceptance, or ranking. For a separately labeled placement on the website, see [sponsorship options](https://awesome-rust.com/sponsor?ref=github-guide). Keep payment details out of public issues and pull requests.
+Submitting a project and receiving an editorial review are free. Sponsorship has no effect on review order, acceptance, or ranking. A [sponsored project page and category listing on the website (US$9.90 once)](https://awesome-rust.com/submit?ref=github-guide) is available separately. Declined paid submissions receive a full refund. Keep payment details out of public issues and pull requests.
 
 ## Running the checks
 
