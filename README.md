@@ -1246,6 +1246,7 @@ See also [Are we web yet?](http://www.arewewebyet.org) and [Rust web framework c
 * Miscellaneous
   * [Autotouch-AI/autotouch-rust](https://github.com/Autotouch-AI/autotouch-rust) [[autotouch](https://crates.io/crates/autotouch)] — Official Rust SDK for the Autotouch AI REST API to manage B2B leads, contact channels, and companies.
   * [cargonauts](https://github.com/cargonauts-rs/cargonauts) — A web framework intended for building maintainable, well-factored web apps.
+  * [magichourhq/magic-hour-rust](https://github.com/magichourhq/magic-hour-rust) [[magic_hour](https://crates.io/crates/magic_hour)] — Official Rust SDK for the Magic Hour API for AI video, image, and audio generation and editing.
   * [pwoolcoc/soup](https://gitlab.com/pwoolcoc/soup) [[soup](https://crates.io/crates/soup)] - A library similar to Pythons BeautifulSoup, designed to enable quick and easy manipulation and querying of HTML documents. [![Build Status](https://gitlab.com/pwoolcoc/soup/badges/master/pipeline.svg)](https://gitlab.com/pwoolcoc/soup/badges/master/pipeline.svg)
   * [rust-embed](https://pyrossh.dev/repos/rust-embed) — A macro to embed static assets into a Rust binary.
   * [thepartly/reflectapi](https://github.com/thepartly/reflectapi) [[reflectapi](https://crates.io/crates/reflectapi)] — Define a web API as plain Rust functions and generate typed TypeScript, Python and Rust clients, typed streams included.
