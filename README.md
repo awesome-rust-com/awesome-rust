@@ -121,12 +121,14 @@ See also [Friends of Rust](https://prev.rust-lang.org/en-US/friends.html) (Organ
 * [linkerd/linkerd2-proxy](https://github.com/linkerd/linkerd2-proxy) — Ultralight service mesh for Kubernetes.
 * [MaidSafe](https://maidsafe.net) — A decentralized platform.
 * [mdBook](https://crates.io/crates/mdbook) — A command line utility to create books from markdown files [<img src="https://api.travis-ci.com/azerupi/mdBook.svg?branch=master">](https://travis-ci.org/azerupi/mdBook)
+* [mollie2999/Aurora](https://github.com/mollie2999/Aurora) — An unofficial native Steam client for Linux and Windows.
 * [nicohman/eidolon](https://github.com/nicohman/eidolon) — A steam and drm-free game registry and launcher for linux and macosx [<img src="https://api.travis-ci.org/nicohman/eidolon.svg?branch=master">](https://travis-ci.org/nicohman/eidolon)
 * [nika](https://github.com/supernovae-st/nika) — Intent-as-code workflow engine for AI: reviewable YAML DAGs statically checked (schema, permits, honest cost floor) before any token is spent. Single binary.
 * [notty](https://github.com/withoutboats/notty) — A new kind of terminal
 * [Pijul](https://pijul.org) — A patch-based distributed version control system
 * [rsign](https://crates.io/crates/rsign) — A simple command-line tool used to generate/sign/verify digital signatures designed to be compatible with Minisign  [![Codeship Status for danielrangel/rsign](https://app.codeship.com/projects/60b28d80-7645-0135-4402-1639b58199d0/status?branch=master)](https://app.codeship.com/projects/244452)
 * [shaunlee/beanstalkd-rs](https://github.com/shaunlee/beanstalkd-rs) — A drop-in replacement for [beanstalkd](https://github.com/beanstalkd/beanstalkd): the same work-queue protocol byte for byte, with built-in TLS, Prometheus metrics and optional Raft replication [![CI](https://github.com/shaunlee/beanstalkd-rs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shaunlee/beanstalkd-rs/actions/workflows/ci.yml)
+* [smresponsibilities/clickless](https://github.com/smresponsibilities/clickless) [[clickless](https://crates.io/crates/clickless)] — Keyboard-driven pointer navigation with two-letter screen grids, Vi-style H/J/K/L movement, and low-level OS hooks. Windows primary, Linux and macOS experimental. [![CI](https://github.com/smresponsibilities/clickless/actions/workflows/ci.yml/badge.svg)](https://github.com/smresponsibilities/clickless/actions/workflows/ci.yml)
 * [Weld](https://github.com/serayuzgur/weld) — Full fake REST API generator [<img src="https://api.travis-ci.org/serayuzgur/weld.svg">](https://travis-ci.org/serayuzgur/weld)
 * [WezTerm](https://github.com/wez/wezterm) — A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
 
@@ -205,6 +207,8 @@ See also [Games Made With Piston](https://github.com/PistonDevelopers/piston/wik
 * [schulke-214/rsnake](https://github.com/schulke-214/rsnake) — Snake written in Rust.
 * [schulke-214/connect-four](https://github.com/schulke-214/connect-four) — A simple connect four implementation.
 * [cristicbz/rust-doom](https://github.com/cristicbz/rust-doom) — A renderer for Doom, may progress to being a playable game [<img src="https://api.travis-ci.org/cristicbz/rust-doom.svg?branch=master">](https://travis-ci.org/cristicbz/rust-doom)
+* [dinukasal/aoe-rs](https://github.com/dinukasal/aoe-rs) — An isometric real-time strategy game in the spirit of Age of Empires, built with macroquad.
+* [dinukasal/fs-rs](https://github.com/dinukasal/fs-rs) — A flight simulator written from scratch in Rust with macroquad, with a 6-DOF flight model and procedurally generated terrain.
 * [Thinkofname/rust-quake](https://github.com/Thinkofname/rust-quake) — Quake map renderer in Rust
 * [aleshaleksey/TGWM](https://github.com/aleshaleksey/TGWM) — An RPG with turned-based mechanics (work in progress) [<img src="https://api.travis-ci.org/aleshaleksey/TGWM.svg?branch=master">](https://travis-ci.org/aleshaleksey/TGWM)
 * [garkimasera/rusted-ruins](https://github.com/garkimasera/rusted-ruins) — Extensible open world rogue like game with pixel art [<img src="https://api.travis-ci.org/garkimasera/rusted-ruins.svg?branch=master">](https://travis-ci.org/garkimasera/rusted-ruins)
@@ -244,6 +248,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [BenSchZA/pier](https://github.com/BenSchZA/pier) — A central repository to manage (add, search metadata, etc.) all your one-liners, scripts, tools, and CLIs [<img src="https://api.travis-ci.com/BenSchZA/pier.svg?branch=master">](https://travis-ci.com/BenSchZA/pier)
 * [NeoPanic/Glim](https://github.com/NeoPanic/Glim) — A macOS file viewer built with Rust and GPUI Kit for Markdown, PDFs, images, JSON, CSV and source code in one workspace
 * [koruworks/mono](https://github.com/koruworks/mono) - Koru, a local-first workspace for notes, docs and files with a native Rust UI (not Electron) that stores notes in a local database, for Windows and macOS
+* [albyho/Cynapse](https://github.com/albyho/Cynapse) — A local-first desktop platform for interactive tutorials and workflows that guides the learner inside the real application instead of a simulator
 
 ### Security tools
 
@@ -254,6 +259,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [elicpeter/nyx](https://crates.io/crates/nyx-scanner) — Local-first security scanner with browser UI. Cross-language taint analysis, flow visualiser, and offline triage. No cloud, no account. [<img src="https://img.shields.io/github/actions/workflow/status/elicpeter/nyx/ci.yml?branch=master">](https://github.com/elicpeter/nyx/actions)
 * [Ockam](https://github.com/ockam-network/ockam) — A suite of tools, programming libraries and infrastructure that make it easy to build devices that communicate securely, privately and trustfully with cloud services and other devices. [<img src="https://github.com/ockam-network/ockam/workflows/Continuous%20Integration/badge.svg">](https://github.com/ockam-network/ockam/actions?query=workflow%3A%22Continuous+Integration%22)
 * [RustNet](https://github.com/domcyrus/rustnet) - A cross platform real time network monitoring tool. [![Build Status](https://github.com/domcyrus/rustnet/workflows/Rust/badge.svg)](https://github.com/domcyrus/rustnet/actions)
+* [madireis/shipcheck](https://github.com/madireis/shipcheck) — Zero-dependency Rust pre-deployment security scanner and stdio MCP server with 15 rules for Next.js, Supabase, Firebase, Stripe, and FastAPI apps. [![CI](https://github.com/madireis/shipcheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/madireis/shipcheck/actions/workflows/ci.yml)
 
 ### System tools
 
@@ -279,6 +285,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [mitnk/cicada](https://github.com/mitnk/cicada) — A bash-like Unix shell [<img src="https://api.travis-ci.org/mitnk/cicada.svg?branch=master">](https://travis-ci.org/mitnk/cicada)
 * [mmstick/fontfinder](https://github.com/mmstick/fontfinder) — GTK3 application for previewing and installing Google's fonts
 * [mmstick/tv-renamer](https://github.com/mmstick/tv-renamer) — A tv series renaming application with an optional GTK3 frontend. [<img src="https://api.travis-ci.org/mmstick/tv-renamer.svg?branch=master">](https://travis-ci.org/mmstick/tv-renamer)
+* [MouseDrive/MouseDrive](https://github.com/MouseDrive/MouseDrive) — Mouse steering for sim racing: turns your mouse and keyboard into a virtual wheel and pedals (vJoy on Windows, uinput on Linux)
 * [netscanner](https://github.com/Chleba/netscanner) - TUI Network Scanner
 * [nushell/nushell](https://github.com/nushell/nushell) — A multiplatform, data oriented shell and a scripting language
 * [Peltoche/lsd](https://github.com/Peltoche/lsd) — An ls with a lot of pretty colors and awesome icons [<img src="https://api.travis-ci.org/Peltoche/lsd.svg?branch=master">](https://travis-ci.org/Peltoche/lsd)
@@ -314,6 +321,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 ### Utilities
 
+* [xgbtxy/ap](https://github.com/xgbtxy/ap) — Single-binary CLI and 37-tool stdio MCP server (`io.github.xgbtxy/ap`) for AI coding agents: Tree-sitter AST code navigation, hashline/AST patching, SQLite FTS5 log compression, 50-slot WAL undo, headless CDP browser QA, and Win32 Job Object sandboxing. [![CI](https://github.com/xgbtxy/ap/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xgbtxy/ap/actions/workflows/ci.yml)
 * [brycx/checkpwn](https://github.com/brycx/checkpwn) — A Have I Been Pwned (HIBP) command-line utility tool that lets you easily check for compromised accounts and passwords.
 * [evansmurithi/cloak](https://github.com/evansmurithi/cloak) — A Command Line OTP (One Time Password) Authenticator application. [<img src="https://api.travis-ci.com/evansmurithi/cloak.svg?branch=master">](https://travis-ci.com/evansmurithi/cloak) [<img src="https://ci.appveyor.com/api/projects/status/9mlfpfru3ng4c689/branch/master?svg=true">](https://ci.appveyor.com/project/evansmurithi/cloak)
 * [arthrp/consoletimer](https://github.com/arthrp/consoleTimer) - Simple timer for your terminal. [<img src="https://api.travis-ci.org/arthrp/consoleTimer.svg?branch=master">](https://travis-ci.org/arthrp/consoleTimer)
@@ -334,6 +342,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 ### Video
 
 * [salihcantekin/RustFrame](https://github.com/salihcantekin/RustFrame) — A privacy-focused, cross-platform screen region sharing tool for video calls [<img src="https://img.shields.io/github/actions/workflow/status/salihcantekin/RustFrame/build-windows.yml?branch=master">](https://github.com/salihcantekin/RustFrame/actions/workflows/build-windows.yml)
+* [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) [[ultrafast](https://crates.io/crates/ultrafast)] — A GPU video engine and CLI that renders JSON scene documents on Metal or Vulkan, without a browser, to H.264, HEVC, AV1 or ProRes [<img src="https://github.com/ultrafastmov/ultrafast/actions/workflows/ci.yml/badge.svg?branch=main">](https://github.com/ultrafastmov/ultrafast/actions/workflows/ci.yml)
 * [yuvadm/slingr](https://github.com/yuvadm/slingr) — A simple CLI for streaming media files over a local network to UPnP media renderers [<img src="https://api.travis-ci.org/yuvadm/slingr.svg?branch=master">](https://travis-ci.org/yuvadm/slingr)
 
 ### Virtualization
@@ -341,6 +350,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) — A lightweight virtual machine for container workload  [Firecracker Microvm](https://firecracker-microvm.github.io/)
 * [tailhook/vagga](https://github.com/tailhook/vagga) — A containerization tool without daemons [<img src="https://api.travis-ci.org/tailhook/vagga.svg?branch=master">](https://travis-ci.org/tailhook/vagga)
 * [virtainer/virtainer-guest-agent](https://github.com/virtainer/virtainer-guest-agent) — QEMU Guest Agent-compatible agent for x86_64 Linux VMs on Cloud Hypervisor, reached over vsock and shipped as a single static binary
+* [ZerologCH/zerolog-migrate](https://github.com/ZerologCH/zerolog-migrate) — VMware ESXi-to-Proxmox VE migration toolkit with an offline WebAssembly planner and a local Rust runner for cold and CBT warm migrations without VDDK
 
 ### Web
 
@@ -367,6 +377,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [just](https://github.com/casey/just) — A handy command runner for project-specific tasks [<img src="https://api.travis-ci.org/casey/just.svg?branch=master">](https://travis-ci.org/casey/just)
 * [lnds/kimun](https://github.com/lnds/kimun) [[kimun](https://crates.io/crates/kimun)] — Code health metrics from the terminal: a project grade from A++ to F--, cyclomatic and cognitive complexity, duplication, Halstead, code smells, and from git history hotspots, ownership, temporal coupling and the blast radius of a change, for 40+ languages [![CI](https://github.com/lnds/kimun/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lnds/kimun/actions/workflows/ci.yml)
 * [Ockam](https://github.com/ockam-network/ockam) — A suite of tools, programming libraries and infrastructure that make it easy to build devices that communicate securely, privately and trustfully with cloud services and other devices. [<img src="https://github.com/ockam-network/ockam/workflows/Continuous%20Integration/badge.svg">](https://github.com/ockam-network/ockam/actions?query=workflow%3A%22Continuous+Integration%22)
+* [Max17190/open-max](https://github.com/Max17190/open-max) [[openmax](https://crates.io/crates/openmax)] — Terminal coding agent for any model with a fixed sub-700-token prompt for prompt caching.
 * [ptags](https://github.com/dalance/ptags) — A parallel universal-ctags wrapper for git repository [![Build Status](https://api.travis-ci.org/dalance/ptags.svg?branch=master)](https://travis-ci.org/dalance/ptags)
 * [Racer](https://github.com/racer-rust/racer) — code completion for Rust [<img src="https://api.travis-ci.com/phildawes/racer.svg?branch=master">](https://travis-ci.org/phildawes/racer)
 * [Rust Regex Playground](https://2fd.github.io/rust-regex-playground/#method=find&regex=%5Cw%2B&text=abc) — Web tool to evaluate rust regular expressions
@@ -482,6 +493,7 @@ See also [Are we (I)DE yet?](https://areweideyet.com/) and [Rust Tools](https://
 * [mockito](https://crates.io/crates/mockito) — HTTP mocking [<img src="https://api.travis-ci.org/lipanski/mockito.svg?branch=master">](https://travis-ci.org/lipanski/mockito)
 * [speculate](https://crates.io/crates/speculate) — An RSpec inspired minimal testing framework for Rust
 * [rust-fuzz/afl.rs](https://github.com/rust-fuzz/afl.rs) — A Rust fuzzer, using [AFL](http://lcamtuf.coredump.cx/afl/) [<img src="https://api.travis-ci.org/rust-fuzz/afl.rs.svg?branch=master">](https://travis-ci.org/rust-fuzz/afl.rs)
+* [supercorp-ai/supercov](https://github.com/supercorp-ai/supercov) [[supercov](https://crates.io/crates/supercov)] — Per-test line, branch and MC/DC coverage and cargo-mutants-compatible mutation testing for cargo test and cargo-nextest
 * [tarpaulin](https://crates.io/crates/cargo-tarpaulin) — A code coverage tool designed for Rust [<img src="https://api.travis-ci.org/repositories/xd009642/tarpaulin.svg?branch=master">](https://travis-ci.org/xd009642/tarpaulin)
 * [xezim](https://github.com/aionhw/xezim) — An Extensible SystemVerilog simulator and verification engine.
 
@@ -651,6 +663,7 @@ See also [About Rust’s Machine Learning Community](https://medium.com/@autumn_
 * [BLAS](https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms) [[blas](https://crates.io/keywords/blas)]
   * [mikkyang/rust-blas](https://github.com/mikkyang/rust-blas) — BLAS bindings
   * [stainless-steel/blas](https://github.com/blas-lapack-rs/blas) — BLAS bindings [<img src="https://api.travis-ci.org/blas-lapack-rs/blas.svg?branch=master">](https://travis-ci.org/blas-lapack-rs/blas)
+* [cmccomb/wavebody](https://github.com/cmccomb/wavebody) [[wavebody](https://crates.io/crates/wavebody)] — A Rust boundary-element solver for first-order wave loads on a single rigid body in deep water.
 * [GMP](https://gmplib.org/)
   * [fizyk20/rust-gmp](https://github.com/fizyk20/rust-gmp) — libgmp bindings [<img src="https://api.travis-ci.org/fizyk20/rust-gmp.svg?branch=master">](https://travis-ci.org/fizyk20/rust-gmp)
 * [GSL](http://www.gnu.org/software/gsl/)
