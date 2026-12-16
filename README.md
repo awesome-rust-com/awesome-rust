@@ -1236,6 +1236,7 @@ See also [Are we web yet?](http://www.arewewebyet.org) and [Rust web framework c
   * [vityafx/urlshortener-rs](https://github.com/vityafx/urlshortener-rs) [[urlshortener](https://crates.io/crates/urlshortener)] — A very simple urlshortener library for Rust. [<img src="https://api.travis-ci.org/vityafx/urlshortener-rs.svg?branch=master">](https://travis-ci.org/vityafx/urlshortener-rs)
   * [c410-f3r/wtx](https://github.com/c410-f3r/wtx) — Client and server with encryption support and reader/writer halves suitable to concurrent tasks.
 * Miscellaneous
+  * [Autotouch-AI/autotouch-rust](https://github.com/Autotouch-AI/autotouch-rust) [[autotouch](https://crates.io/crates/autotouch)] — Official Rust SDK for the Autotouch AI REST API to manage B2B leads, contact channels, and companies.
   * [cargonauts](https://github.com/cargonauts-rs/cargonauts) — A web framework intended for building maintainable, well-factored web apps.
   * [pwoolcoc/soup](https://gitlab.com/pwoolcoc/soup) [[soup](https://crates.io/crates/soup)] - A library similar to Pythons BeautifulSoup, designed to enable quick and easy manipulation and querying of HTML documents. [![Build Status](https://gitlab.com/pwoolcoc/soup/badges/master/pipeline.svg)](https://gitlab.com/pwoolcoc/soup/badges/master/pipeline.svg)
   * [rust-embed](https://pyrossh.dev/repos/rust-embed) — A macro to embed static assets into a Rust binary.
