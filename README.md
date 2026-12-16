@@ -300,6 +300,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [netscanner](https://github.com/Chleba/netscanner) - TUI Network Scanner
 * [nushell/nushell](https://github.com/nushell/nushell) — A multiplatform, data oriented shell and a scripting language
 * [Peltoche/lsd](https://github.com/Peltoche/lsd) — An ls with a lot of pretty colors and awesome icons [<img src="https://api.travis-ci.org/Peltoche/lsd.svg?branch=master">](https://travis-ci.org/Peltoche/lsd)
+* [picogeeks/blip](https://github.com/picogeeks/blip) — Lightweight internet speed test TUI and CLI with live braille trends, local SQLite history, VPN/interface detection, and Privacy Mode.
 * [pop-os/debrep](https://github.com/pop-os/debrepbuild) — APT repository tool for building and managing an APT repo
 * [pop-os/system76-power](https://github.com/pop-os/system76-power/) — Linux power management daemon (DBus-interface) with CLI tool.
 * [RahulP5/SerialLoom](https://github.com/RahulP5/SerialLoom) — Virtual COM ports for Windows with a live visual editor: null-modem pairs, port splitting and joining, and serial-to-TCP bridging. [<img src="https://github.com/RahulP5/SerialLoom/actions/workflows/ci.yml/badge.svg?branch=main">](https://github.com/RahulP5/SerialLoom/actions/workflows/ci.yml)
