@@ -2,7 +2,7 @@
 
 These projects are relevant to Rust users but do not meet the main list's strict **Rust > 70%** threshold, or the individual linked item is implemented in another language. Placement here describes the inclusion scope, not the project's quality or usefulness.
 
-Language percentages are snapshots from 2026-11-10. GitHub values use Linguist byte statistics; GitLab values use its language-percentage endpoint. A repository-wide percentage cannot establish the language of a single linked script.
+Unless otherwise dated, language percentages are snapshots from 2026-11-10. GitHub values use Linguist byte statistics; GitLab values use its language-percentage endpoint. A repository-wide percentage cannot establish the language of a single linked script.
 
 [Main list](README.md) · [Curation criteria](CURATION.md) · [Audit record](docs/curation-audit-2026-11-10.md)
 
@@ -11,6 +11,8 @@ Language percentages are snapshots from 2026-11-10. GitHub values use Linguist b
 | [denoland/deno](https://github.com/denoland/deno) | Applications | 62.29% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L113](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L113) |
 | [fractalide/fractalide](https://github.com/fractalide/fractalide) | Applications | 20.21% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L122](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L122) |
 | [Moresyl/dsh-studio](https://github.com/Moresyl/dsh-studio) | Applications | 46.98% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L133](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L133) |
+| [ParthJadhav/Tmuxer](https://github.com/ParthJadhav/Tmuxer) | — | 35.42% | Tauri launcher for tmux sessions with [Rust session handling](https://github.com/ParthJadhav/Tmuxer/blob/main/src-tauri/src/tmux.rs) and a TypeScript UI. [GitHub languages](https://api.github.com/repos/ParthJadhav/Tmuxer/languages), 2026-12-17. |
+| [ParthJadhav/Verve](https://github.com/ParthJadhav/Verve) | — | 50.66% | Tauri launcher for apps and files with [Rust search and calculation](https://github.com/ParthJadhav/Verve/tree/master/src-tauri/src/util) and a Svelte UI. [GitHub languages](https://api.github.com/repos/ParthJadhav/Verve/languages), 2026-12-17. |
 | [Vallic/MorphGate](https://github.com/Vallic/MorphGate) | Applications | 66.61% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L134](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L134) |
 | [sandstorm-io/collections-app](https://github.com/sandstorm-io/collections-app) | Applications | 67.57% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L140](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L140) |
 | [servo/servo](https://github.com/servo/servo) | Applications | 65.94% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L141](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L141) |
