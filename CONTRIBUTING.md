@@ -43,7 +43,7 @@ GitHub submissions and editorial review are free. Sponsorship has no effect on r
 
 A [sponsored project page and category listing](https://awesome-rust.com/submit?ref=github-guide) costs US$9.90 once. The page gives you a shareable URL, a project description and direct links to your repository and official website when available. Declined paid submissions receive a full refund.
 
-For a launch or release, [check availability for the directory spotlight](https://awesome-rust.com/sponsor?ref=github-guide). It costs US$9.90 for seven days above the directory search box. Keep payment details out of public issues and pull requests.
+For a launch or release, [sponsor the directory](https://awesome-rust.com/sponsor?ref=github-guide). The single spot above the search box costs US$19.90 for 30 days, paid once through Stripe. Enter your public GitHub repository at checkout. Keep payment details out of public issues and pull requests.
 
 ## Running the checks
 

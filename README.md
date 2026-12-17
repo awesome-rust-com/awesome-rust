@@ -14,7 +14,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/a
 Give people who discover your project a page they can share, with a description and direct links to your repository and official website when available.
 
 - **Sponsored project page · US$9.90 once.** Get a dedicated page and a labeled listing in the relevant category after review. No subscription or scheduled expiry. Full refund if declined. [Submit your project](https://awesome-rust.com/submit?ref=github-readme).
-- **Directory spotlight · US$9.90 for 7 days.** Get the single sponsored slot above the directory search box for an agreed week. [Check availability](https://awesome-rust.com/sponsor?ref=github-readme).
+- **Directory spotlight · US$19.90 for 30 days.** Get the single sponsored slot above the directory search box. Pay once through Stripe and enter your public GitHub repository. [Sponsor the directory](https://awesome-rust.com/sponsor?ref=github-readme).
 
 GitHub submissions and reviews are free. Sponsorship has no effect on GitHub review, acceptance or ranking.
 
