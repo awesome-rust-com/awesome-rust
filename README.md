@@ -289,6 +289,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [Glubiz/zirv](https://github.com/Glubiz/zirv-dynamic-cli) - CLI for workflow automation via YAML/JSON/TOML scripts
 * [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) — Safety-first disk cleaner and space analyzer for macOS and Windows, with visual storage maps, duplicate detection, app uninstall, and local review before deletion.
 * [hex22a/cidit](https://github.com/hex22a/cidit) - CIDR Inspection Tool  ![CI](https://github.com/hex22a/cidit/actions/workflows/test.yml/badge.svg)
+* [HuChengSheng/rfrp](https://github.com/HuChengSheng/rfrp) — High-performance reverse proxy for NAT traversal with frp interoperability, native TLS 1.3 tunnels and automatic Zstandard compression.
 * [j0ru/kickoff](https://github.com/j0ru/kickoff) — Fast wayland program launcher
 * [lotabout/rargs](https://github.com/lotabout/rargs) [[rargs](https://crates.io/crates/rargs)] — xargs + awk with pattern matching support [<img src="https://api.travis-ci.org/lotabout/rargs.svg?branch=master">](https://travis-ci.org/lotabout/rargs)
 * [lotabout/skim](https://github.com/lotabout/skim) — A fuzzy finder in pure rust [<img src="https://api.travis-ci.org/lotabout/skim.svg?branch=master">](https://travis-ci.org/lotabout/skim)
