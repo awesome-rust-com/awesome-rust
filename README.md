@@ -274,6 +274,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 ### System tools
 
+* [BigTiger12688/BatteryHub](https://github.com/BigTiger12688/BatteryHub) — Monitor Bluetooth and 2.4 GHz peripheral batteries from the Windows system tray or command line.
 * [brocode/fblog](https://github.com/brocode/fblog) — Small command-line JSON Log viewer [<img src="https://api.travis-ci.org/brocode/fblog.svg?branch=master">](https://travis-ci.org/brocode/fblog)
 * [buster/rrun](https://github.com/buster/rrun) — A command launcher for Linux, similar to gmrun  [<img src="https://api.travis-ci.org/buster/rrun.svg?branch=master">](https://travis-ci.org/buster/rrun)
 * [Causeway](https://wildernessinteractive.com/causeway) — A standalone Rust MCP server for controlling Chromium through the Chrome DevTools Protocol. [[source]](https://github.com/wilderness-interactive/causeway)
