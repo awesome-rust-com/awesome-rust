@@ -275,6 +275,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 ### System tools
 
 * [brocode/fblog](https://github.com/brocode/fblog) — Small command-line JSON Log viewer [<img src="https://api.travis-ci.org/brocode/fblog.svg?branch=master">](https://travis-ci.org/brocode/fblog)
+* [brokenstring777/EdgeWave](https://github.com/brokenstring777/EdgeWave) — Wallpaper-first edge launcher for Windows 11 with A–Z/pinyin wave selection and D3D11 liquid-glass refraction; pure Rust, ~1.9 MiB, fully offline.
 * [buster/rrun](https://github.com/buster/rrun) — A command launcher for Linux, similar to gmrun  [<img src="https://api.travis-ci.org/buster/rrun.svg?branch=master">](https://travis-ci.org/buster/rrun)
 * [Causeway](https://wildernessinteractive.com/causeway) — A standalone Rust MCP server for controlling Chromium through the Chrome DevTools Protocol. [[source]](https://github.com/wilderness-interactive/causeway)
 * [chiarorosa/claude-codex-taskbar](https://github.com/chiarorosa/claude-codex-taskbar) — Windows 10/11 taskbar widget showing Claude Code and Codex usage limits next to CPU, RAM, GPU and disk activity (raw Win32 + Direct2D, single exe under 1 MB) [![CI](https://github.com/chiarorosa/claude-codex-taskbar/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/chiarorosa/claude-codex-taskbar/actions/workflows/ci.yml)
