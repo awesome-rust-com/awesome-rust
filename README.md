@@ -355,6 +355,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [gitlogue](https://github.com/unhappychoice/gitlogue) — A TUI screensaver that visualizes Git commit history in your terminal.
 * [repoch](https://github.com/lucawen/repoch) — Convert epoch to datetime and datetime to epoch [<img src="https://api.travis-ci.com/lucawen/repoch.svg?branch=master">](https://travis-ci.com/lucawen/repoch/)
 * [arjav0703/cargofetch](https://github.com/arjav0703/cargofetch) — A lightweight fetch utility to show metadata about your rust project.
+* [itsundoable/undo-cli](https://github.com/itsundoable/undo-cli) — Savepoints for code, databases and env files, so anything an AI coding agent changes can be rolled back with one command.
 
 ### Video
 
