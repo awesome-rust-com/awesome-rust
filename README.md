@@ -1270,6 +1270,7 @@ A registry allows you to publish your Rust libraries as crate packages, to share
   * [TeXitoi/benchmarksgame-rs](https://github.com/TeXitoi/benchmarksgame-rs) — Rust implementations for the [The Computer Language Benchmarks Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/) [<img src="https://api.travis-ci.org/TeXitoi/benchmarksgame-rs.svg?branch=master">](https://travis-ci.org/TeXitoi/benchmarksgame-rs)
   * [c410-f3r/wtx-bench](https://github.com/c410-f3r/wtx-bench) — A set of WEB benchmarks available at <https://c410-f3r.github.io/wtx-bench>.
   * [diesel-rs/metrics](https://github.com/diesel-rs/metrics) — Describes the performance of all major database clients across different scenarios.
+* [Built with Rust](https://builtwithrust.com/) — Directory of websites, apps and tools built with Rust, organized by category.
 * Decks & Presentations
   * [Learning systems programming with Rust](https://speakerdeck.com/jvns/learning-systems-programming-with-rust) — Presented by [Julia Evans](https://twitter.com/@b0rk) @ Rustconf 2016.
   * [Shipping a Solid Rust Crate](https://www.youtube.com/watch?v=t4CyEKb-ywA) — Presented by [Michael Gattozzi](https://github.com/mgattozzi) @ RustConf 2017
