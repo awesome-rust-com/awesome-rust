@@ -317,6 +317,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 ### Text editors
 
+* [DamienDrash/ferris-idea](https://github.com/DamienDrash/ferris-idea) — An IntelliJ-style desktop IDE built on GPUI, with language servers, debugger, Git, a SQL client and an MCP server for AI agents.
 * [gchp/iota](https://github.com/gchp/iota) — A simple text editor [<img src="https://api.travis-ci.org/gchp/iota.svg?branch=master">](https://travis-ci.org/gchp/iota)
 * [lapce/lapce](https://github.com/lapce/lapce) — A fast, extensible code editor written in Rust.
 * [mathall/rim](https://github.com/mathall/rim) — Vim-like text editor written in Rust [<img src="https://api.travis-ci.org/mathall/rim.svg?branch=master">](https://travis-ci.org/mathall/rim)
