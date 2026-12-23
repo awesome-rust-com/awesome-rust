@@ -1263,6 +1263,7 @@ A registry allows you to publish your Rust libraries as crate packages, to share
 
 * [Crates](https://crates.io) - The official public registry for Rust/Cargo.
 * [Cloudsmith :heavy_dollar_sign:](https://cloudsmith.io/l/cargo-registry/) - A fully managed package management SaaS, with first-class support for public and private Cargo/Rust registries (plus many others). Has a generous free-tier and is also completely free for open-source.
+* [Depot Packages :heavy_dollar_sign:](https://depot.dev/docs/packages/cargo) - A hosted sparse Cargo registry for publishing private crates and caching crates.io downloads. Checks cached crates against OSV.dev security advisories.
 
 ## Resources
 
