@@ -2,7 +2,7 @@
 
 These projects are relevant to Rust users but do not meet the main list's strict **Rust > 70%** threshold, or the individual linked item is implemented in another language. Placement here describes the inclusion scope, not the project's quality or usefulness.
 
-Language percentages are snapshots from 2026-11-10. GitHub values use Linguist byte statistics; GitLab values use its language-percentage endpoint. A repository-wide percentage cannot establish the language of a single linked script.
+Unless otherwise dated, language percentages are snapshots from 2026-11-10. GitHub values use Linguist byte statistics; GitLab values use its language-percentage endpoint. A repository-wide percentage cannot establish the language of a single linked script.
 
 [Main list](README.md) · [Curation criteria](CURATION.md) · [Audit record](docs/curation-audit-2026-11-10.md)
 
@@ -15,6 +15,7 @@ Language percentages are snapshots from 2026-11-10. GitHub values use Linguist b
 | [sandstorm-io/collections-app](https://github.com/sandstorm-io/collections-app) | Applications | 67.57% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L140](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L140) |
 | [servo/servo](https://github.com/servo/servo) | Applications | 65.94% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L141](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L141) |
 | [Tura-AI/tura](https://github.com/Tura-AI/tura) | Applications | 62.43% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L144](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L144) |
+| [tx7do/rushwind-admin](https://github.com/tx7do/rushwind-admin) | — | 25.98% | Enterprise admin scaffold with a [Rust backend](https://github.com/tx7do/rushwind-admin/tree/main/backend/apps/admin) (axum + SeaORM, Protobuf contract codegen, multi-tenant RBAC) and Vue 3 / React 19 frontends. [GitHub languages](https://api.github.com/repos/tx7do/rushwind-admin/languages), 2026-12-23. |
 | [IntersectMBO/cardano-cli](https://github.com/IntersectMBO/cardano-cli) | Applications / Cryptocurrencies | 0.00% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L165](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L165) |
 | [Joystream/joystream](https://github.com/Joystream/joystream) | Applications / Cryptocurrencies | 59.84% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L172](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L172) |
 | [seppo0010/rsedis](https://github.com/seppo0010/rsedis) | Applications / Database | 54.84% | Does not meet the strict Rust > 70% inclusion threshold; [original entry, L194](https://github.com/awesome-rust-com/awesome-rust/blob/df0b5d1f333f0573b07cb9cdfc479d5a4f306004/README.md#L194) |
