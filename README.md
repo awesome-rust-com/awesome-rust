@@ -612,6 +612,7 @@ See also [About Rust’s Machine Learning Community](https://medium.com/@autumn_
 * [pop-os/bus-writer](https://github.com/pop-os/bus-writer) — Generic single-reader, multi-writer
 * [Rayon](https://github.com/rayon-rs/rayon) – A data parallelism library for Rust [<img src="https://api.travis-ci.org/rayon-rs/rayon.svg?branch=master">](https://travis-ci.org/rayon-rs/rayon)
 * [rustcc/coroutine-rs](https://github.com/rustcc/coroutine-rs) – Coroutine Library in Rust [<img src="https://img.shields.io/travis/rustcc/coroutine-rs.svg">](https://travis-ci.org/rustcc/coroutine-rs)
+* [skelf-labs/numaperf](https://github.com/skelf-labs/numaperf) [[numaperf](https://crates.io/crates/numaperf)] — NUMA-aware runtime: topology discovery, RAII thread pinning, per-region memory placement policies, a per-node executor with work stealing and per-node sharded data. [![CI](https://github.com/skelf-labs/numaperf/actions/workflows/ci.yml/badge.svg)](https://github.com/skelf-labs/numaperf/actions/workflows/ci.yml)
 * [zonyitoo/coio-rs](https://github.com/zonyitoo/coio-rs) – Coroutine I/O for Rust [<img src="https://api.travis-ci.org/zonyitoo/coio-rs.svg?branch=master">](https://travis-ci.org/zonyitoo/coio-rs)
 
 ### Cloud
