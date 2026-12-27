@@ -446,6 +446,8 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 See also [Foreign Function Interface](https://doc.rust-lang.org/book/first-edition/ffi.html),  [The Rust FFI Omnibus](http://jakegoulding.com/rust-ffi-omnibus/) (a collection of examples of using code written in Rust from other languages) and [FFI examples written in Rust](https://github.com/alexcrichton/rust-ffi-examples).
 
+* Blood
+  * [Michalogene/transferrin](https://github.com/Michalogene/transferrin) — Generate typed Blood bindings and Rust shims for supported Rust crate APIs.
 * C++
   * [rust-lang/rust-bindgen](https://github.com/rust-lang/rust-bindgen) — A Rust bindings generator
 * Java
