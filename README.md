@@ -346,6 +346,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [arthrp/quick-skeleton](https://github.com/arthrp/quick-skeleton) — Project scaffolding tool, similar to Yeoman and Slush. [<img src="https://api.travis-ci.org/arthrp/quick-skeleton.svg?branch=master">](https://travis-ci.org/arthrp/quick-skeleton)
 * [whitfin/s3-concat](https://github.com/whitfin/s3-concat) — A command line tool to concatenate Amazon S3 files remotely using flexible patterns.
 * [whitfin/s3-meta](https://github.com/whitfin/s3-meta) — A command line tool to gather metadata about your Amazon S3 buckets.
+* [Ares123134/smart-t9](https://github.com/Ares123134/smart-t9) — Lightweight Windows tray utility for adaptive per-key mechanical switch anti-chatter and offline Bayesian RU/EN typo correction (~12 MB RAM, no logging). [![CI](https://github.com/Ares123134/smart-t9/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ares123134/smart-t9/actions/workflows/ci.yml)
 * [Tabiew](https://github.com/shshemi/tabiew) — A lightweight TUI app to view and query CSV files.
 * [thanks-stars](https://github.com/Kenzo-Wada/thanks-stars) — CLI that stars the GitHub repositories your project depends on across multiple ecosystems.
 * [Tuckr](https://github.com/RaphGL/Tuckr) — A dotfile and symlink manager that requires no configuration, inspired by GNU Stow's approach.
