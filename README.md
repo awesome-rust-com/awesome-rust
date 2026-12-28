@@ -403,6 +403,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [Rustup](https://github.com/rust-lang/rustup.rs) — the Rust toolchain installer [<img src="https://api.travis-ci.com/rust-lang/rustup.rs.svg?branch=master">](https://travis-ci.org/rust-lang/rustup.rs)
 * [Sourcey](https://sourcey.com) ([crates.io](https://crates.io/crates/sourcey)) - Builds self-hosted static Rust API documentation from rustdoc JSON.
 * [tinyrick](https://github.com/mcandre/tinyrick) a basic task dependency tool emphasizing Rust functions over raw shell commands.
+* [zipline-ci/fast-artifact](https://github.com/zipline-ci/fast-artifact) — Drop-in replacements for the `actions/upload-artifact` and `actions/download-artifact` GitHub Actions, with parallel compression and transfer.
 
 ### Build system
 
