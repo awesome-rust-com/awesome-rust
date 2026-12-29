@@ -254,6 +254,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 ### Productivity
 
+* [longint2/deckc](https://github.com/longint2/deckc) — Headless pure-Rust PPTX compiler that builds editable PowerPoint decks from declarative YAML with deterministic layout linting and visual QA preview grids.
 * [eureka](https://crates.io/crates/eureka) — A CLI tool to input and store your ideas without leaving the terminal
 * [BenSchZA/pier](https://github.com/BenSchZA/pier) — A central repository to manage (add, search metadata, etc.) all your one-liners, scripts, tools, and CLIs [<img src="https://api.travis-ci.com/BenSchZA/pier.svg?branch=master">](https://travis-ci.com/BenSchZA/pier)
 * [NeoPanic/Glim](https://github.com/NeoPanic/Glim) — A macOS file viewer built with Rust and GPUI Kit for Markdown, PDFs, images, JSON, CSV and source code in one workspace
