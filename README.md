@@ -260,6 +260,8 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [koruworks/mono](https://github.com/koruworks/mono) - Koru, a local-first workspace for notes, docs and files with a native Rust UI (not Electron) that stores notes in a local database, for Windows and macOS
 * [albyho/Cynapse](https://github.com/albyho/Cynapse) — A local-first desktop platform for interactive tutorials and workflows that guides the learner inside the real application instead of a simulator
 
+* [Zul-Qarnain/scholara](https://github.com/Zul-Qarnain/scholara) — A local-first open-source reference manager (Zotero alternative) with a native GPUI desktop app, CLI, MCP server, and add-by-DOI/ISBN with open-access PDF download.
+
 ### Security tools
 
 * [kpcyrd/badtouch](https://github.com/kpcyrd/badtouch) — A scriptable network authentication cracker [<img src="https://api.travis-ci.org/kpcyrd/badtouch.svg?branch=master">](https://travis-ci.org/kpcyrd/badtouch)
