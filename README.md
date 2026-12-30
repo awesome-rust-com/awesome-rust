@@ -290,6 +290,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) — Safety-first disk cleaner and space analyzer for macOS and Windows, with visual storage maps, duplicate detection, app uninstall, and local review before deletion.
 * [hex22a/cidit](https://github.com/hex22a/cidit) - CIDR Inspection Tool  ![CI](https://github.com/hex22a/cidit/actions/workflows/test.yml/badge.svg)
 * [j0ru/kickoff](https://github.com/j0ru/kickoff) — Fast wayland program launcher
+* [Kelll31/Bloatmark](https://github.com/Kelll31/Bloatmark) — Compare disk usage, memory, first launch time and uninstall leftovers between two app releases on Windows x64 (alpha).
 * [lotabout/rargs](https://github.com/lotabout/rargs) [[rargs](https://crates.io/crates/rargs)] — xargs + awk with pattern matching support [<img src="https://api.travis-ci.org/lotabout/rargs.svg?branch=master">](https://travis-ci.org/lotabout/rargs)
 * [lotabout/skim](https://github.com/lotabout/skim) — A fuzzy finder in pure rust [<img src="https://api.travis-ci.org/lotabout/skim.svg?branch=master">](https://travis-ci.org/lotabout/skim)
 * [m4b/bingrep](https://github.com/m4b/bingrep) — Greps through binaries from various OSs and architectures, and colors them. [<img src="https://api.travis-ci.org/m4b/bingrep.svg?branch=master">](https://travis-ci.org/m4b/bingrep)
