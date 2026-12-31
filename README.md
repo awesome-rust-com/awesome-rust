@@ -430,6 +430,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
   * [liuchong/cargo-x](https://github.com/liuchong/cargo-x) — A very simple third-party cargo subcommand to execute a custom command [<img src="https://api.travis-ci.org/liuchong/cargo-x.svg?branch=master">](https://travis-ci.org/liuchong/cargo-x)
   * [dtolnay/cargo-expand](https://github.com/dtolnay/cargo-expand) — Expand macros in your source code
 * [alex09x/mitts](https://github.com/alex09x/mitts) [[mitts](https://crates.io/crates/mitts)] — Rust-first build system that reads Cargo.toml and Cargo.lock and shares compiled artifacts across projects and worktrees through a content-addressed cache
+* [apenugon/maraca](https://github.com/apenugon/maraca) — Package manager, build system, and verification CLI for the Rattle language with sandboxed AnTT proof checking, multi-target builds (Linux, macOS, WASM), and an MCP server
 
 ### Embedded
 
