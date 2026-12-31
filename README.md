@@ -271,6 +271,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [Ockam](https://github.com/ockam-network/ockam) — A suite of tools, programming libraries and infrastructure that make it easy to build devices that communicate securely, privately and trustfully with cloud services and other devices. [<img src="https://github.com/ockam-network/ockam/workflows/Continuous%20Integration/badge.svg">](https://github.com/ockam-network/ockam/actions?query=workflow%3A%22Continuous+Integration%22)
 * [RustNet](https://github.com/domcyrus/rustnet) - A cross platform real time network monitoring tool. [![Build Status](https://github.com/domcyrus/rustnet/workflows/Rust/badge.svg)](https://github.com/domcyrus/rustnet/actions)
 * [madireis/shipcheck](https://github.com/madireis/shipcheck) — Zero-dependency Rust pre-deployment security scanner and stdio MCP server with 15 rules for Next.js, Supabase, Firebase, Stripe, and FastAPI apps. [![CI](https://github.com/madireis/shipcheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/madireis/shipcheck/actions/workflows/ci.yml)
+* [whereisdw/ward](https://github.com/whereisdw/ward) [[ward-audit](https://crates.io/crates/ward-audit)] — Read-only local security auditor for AI coding agent sessions (Claude Code, Codex): scans secret files, leaked keys, destructive commands, and network egress with zero telemetry.
 
 ### System tools
 
