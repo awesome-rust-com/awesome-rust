@@ -149,6 +149,7 @@ See also [Friends of Rust](https://prev.rust-lang.org/en-US/friends.html) (Organ
 ### CI/CD Runners
 
 * [Conveyor](https://github.com/sumant1122/Conveyor) — Fast, secure, local-first CI/CD pipelines with a real-time TUI. DAG workflows, cron triggers, and artifact management powered by Rust.
+* [ryanduguid/release-policy](https://github.com/ryanduguid/release-policy) — Reusable GitHub Actions workflows and CLI for releasing Python packages, Rust binaries, source archives and skill packs with checksums and SLSA provenance.
 
 ### Container Engines
 
@@ -259,6 +260,10 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [NeoPanic/Glim](https://github.com/NeoPanic/Glim) — A macOS file viewer built with Rust and GPUI Kit for Markdown, PDFs, images, JSON, CSV and source code in one workspace
 * [koruworks/mono](https://github.com/koruworks/mono) - Koru, a local-first workspace for notes, docs and files with a native Rust UI (not Electron) that stores notes in a local database, for Windows and macOS
 * [albyho/Cynapse](https://github.com/albyho/Cynapse) — A local-first desktop platform for interactive tutorials and workflows that guides the learner inside the real application instead of a simulator
+* [ryanduguid/aasb-corpus](https://github.com/ryanduguid/aasb-corpus) — Offline Rust CLI and local stdio MCP server for searching Australian Accounting Standards (AASB) PDFs via SQLite FTS5 with source hashes.
+* [ryanduguid/australian-accounting](https://github.com/ryanduguid/australian-accounting) — Local Rust calculation engines and stdio MCP server (`aus-accounting-mcp`) for Australian tax, BAS, GST, Division 7A, payroll and Payday Super.
+* [ryanduguid/DrDebits](https://github.com/ryanduguid/DrDebits) — Offline draft checker (`drdebits_build`) and guardrail guide for AI-assisted Australian tax, BAS and accounting work.
+* [ryanduguid/PaulGoodman](https://github.com/ryanduguid/PaulGoodman) — Builds and searches a local corpus of Commonwealth tax legislation from Australia's Federal Register of Legislation, with citation checks.
 
 ### Security tools
 
