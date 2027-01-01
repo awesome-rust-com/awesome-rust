@@ -674,6 +674,8 @@ See also [About Rust’s Machine Learning Community](https://medium.com/@autumn_
   * [JeffBelgum/rust-snappy](https://github.com/JeffBelgum/rust-snappy) — [snappy](https://github.com/google/snappy) bindings [<img src="https://api.travis-ci.org/JeffBelgum/rust-snappy.svg?branch=master">](https://travis-ci.org/JeffBelgum/rust-snappy)
 * tar
   * [alexcrichton/tar-rs](https://github.com/alexcrichton/tar-rs) — tar archive reading/writing in Rust [<img src="https://api.travis-ci.com/alexcrichton/tar-rs.svg?branch=master">](https://travis-ci.org/alexcrichton/tar-rs)
+* zstd
+  * [bitcoin-2050/zstd](https://github.com/bitcoin-2050/zstd) [[bitcoin2050-zstd](https://crates.io/crates/bitcoin2050-zstd)] — Zstandard compression and decompression in Rust: every level, streams and dictionaries, no C library
 
 ### Computation
 
