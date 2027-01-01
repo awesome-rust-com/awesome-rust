@@ -236,6 +236,7 @@ See also [Games Made With Piston](https://github.com/PistonDevelopers/piston/wik
 * [ivanceras/svgbob](https://github.com/ivanceras/svgbob) — converts ASCII diagrams into SVG graphics [<img src="https://api.travis-ci.org/ivanceras/svgbob.svg">](https://travis-ci.org/ivanceras/svgbob)
 * [jangtrinh/design-os-studio](https://github.com/jangtrinh/design-os-studio) — Free desktop interface design app that opens and saves .fig files, with a built-in MCP server for AI coding agents
 * [Twinklebear/tray_rust](https://github.com/Twinklebear/tray_rust) — A ray tracer [<img src="https://api.travis-ci.org/Twinklebear/tray_rust.svg">](https://travis-ci.org/Twinklebear/tray_rust)
+* [yungSNAT/ApollinaireASCII](https://github.com/yungSNAT/ApollinaireASCII) [[apollinaire-ascii](https://crates.io/crates/apollinaire-ascii)] — ASCII art generator turning images, video, text and Mermaid diagrams into printable ASCII characters, with CLI, library, MCP server and WebAssembly browser editor.
 * Image processing:
   * [spejss/Image-Processing-CLI-in-Rust](https://github.com/spejss/Image-Processing-CLI-in-Rust) — CLI for processing images, generating histograms. [![Build Status](https://api.travis-ci.org/spejss/Image-Processing-CLI-in-Rust.svg?branch=master)](https://travis-ci.org/spejss/Image-Processing-CLI-in-Rust)
 
@@ -259,6 +260,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [NeoPanic/Glim](https://github.com/NeoPanic/Glim) — A macOS file viewer built with Rust and GPUI Kit for Markdown, PDFs, images, JSON, CSV and source code in one workspace
 * [koruworks/mono](https://github.com/koruworks/mono) - Koru, a local-first workspace for notes, docs and files with a native Rust UI (not Electron) that stores notes in a local database, for Windows and macOS
 * [albyho/Cynapse](https://github.com/albyho/Cynapse) — A local-first desktop platform for interactive tutorials and workflows that guides the learner inside the real application instead of a simulator
+* [yungSNAT/PlutarchPages](https://github.com/yungSNAT/PlutarchPages) — Offline PDF reader, editor, OCR and redaction toolkit (desktop, CLI, web and opt-in MCP) with a redaction audit for text left behind. Fork of PdfCraft.
 
 ### Security tools
 
@@ -268,6 +270,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [kpcyrd/sn0int](https://github.com/kpcyrd/sn0int) — A semi-automatic OSINT framework and package manager [<img src="https://api.travis-ci.org/kpcyrd/sn0int.svg?branch=master">](https://travis-ci.org/kpcyrd/sn0int)
 * [elicpeter/nyx](https://crates.io/crates/nyx-scanner) — Local-first security scanner with browser UI. Cross-language taint analysis, flow visualiser, and offline triage. No cloud, no account. [<img src="https://img.shields.io/github/actions/workflow/status/elicpeter/nyx/ci.yml?branch=master">](https://github.com/elicpeter/nyx/actions)
 * [nib](https://github.com/getnib/nib) — Minimal single-file Rust AI agent kernel (1,049 core LOC, 3 crates, 2.26 MB) with one bash tool, editable `transcript.json`, and self-modifiable `.nib/bin/` swarm scaffold [![CI](https://github.com/getnib/nib/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/getnib/nib/actions/workflows/ci.yml)
+* [yungSNAT/HadesHelm](https://github.com/yungSNAT/HadesHelm) — Offline CLI preparing Australian Privacy Act 1988 access, correction and deletion requests for data brokers, recruiters and businesses.
 * [Ockam](https://github.com/ockam-network/ockam) — A suite of tools, programming libraries and infrastructure that make it easy to build devices that communicate securely, privately and trustfully with cloud services and other devices. [<img src="https://github.com/ockam-network/ockam/workflows/Continuous%20Integration/badge.svg">](https://github.com/ockam-network/ockam/actions?query=workflow%3A%22Continuous+Integration%22)
 * [RustNet](https://github.com/domcyrus/rustnet) - A cross platform real time network monitoring tool. [![Build Status](https://github.com/domcyrus/rustnet/workflows/Rust/badge.svg)](https://github.com/domcyrus/rustnet/actions)
 * [madireis/shipcheck](https://github.com/madireis/shipcheck) — Zero-dependency Rust pre-deployment security scanner and stdio MCP server with 15 rules for Next.js, Supabase, Firebase, Stripe, and FastAPI apps. [![CI](https://github.com/madireis/shipcheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/madireis/shipcheck/actions/workflows/ci.yml)
@@ -332,6 +335,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [vishaltelangre/ff](https://github.com/vishaltelangre/ff) — Find files (ff) by name! [<img src="https://api.travis-ci.org/vishaltelangre/ff.svg?branch=master">](https://travis-ci.org/vishaltelangre/ff)
 * [whitfin/bytelines](https://github.com/whitfin/bytelines) — Read input lines as byte slices for high efficiency.
 * [whitfin/runiq](https://github.com/whitfin/runiq) — an efficient way to filter duplicate lines from unsorted input.
+* [yungSNAT/Laconic](https://github.com/yungSNAT/Laconic) — Australian English prose linter (`laconic-check`), MCP server, WebAssembly browser checker and agent writing skill that flags dropped or altered facts.
 
 ### Utilities
 
@@ -355,6 +359,9 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [gitlogue](https://github.com/unhappychoice/gitlogue) — A TUI screensaver that visualizes Git commit history in your terminal.
 * [repoch](https://github.com/lucawen/repoch) — Convert epoch to datetime and datetime to epoch [<img src="https://api.travis-ci.com/lucawen/repoch.svg?branch=master">](https://travis-ci.com/lucawen/repoch/)
 * [arjav0703/cargofetch](https://github.com/arjav0703/cargofetch) — A lightweight fetch utility to show metadata about your rust project.
+* [yungSNAT/BigSister](https://github.com/yungSNAT/BigSister) — Offline token spend, cache bust and transcript forensics CLI for AI coding agents.
+* [yungSNAT/DiogenesLamp](https://github.com/yungSNAT/DiogenesLamp) — CLI and local web viewer that scrapes and indexes Yupoo seller catalogues onto one searchable page.
+* [yungSNAT/local-clone-backup](https://github.com/yungSNAT/local-clone-backup) — Backs up local clones and worktrees of GitHub repositories as Git bundles, restoring and checking each bundle before keeping it.
 
 ### Video
 
