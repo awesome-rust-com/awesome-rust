@@ -1197,6 +1197,7 @@ See also [Are we game yet?](http://arewegameyet.com)
 
 ### Virtualization
 
+* [apenugon/chronovm](https://github.com/apenugon/chronovm) — Bare-metal Linux 6.12 KVM microVM cloud & 40+ pure-Rust agent sandbox crates with sub-10 ms Merkle CoW forks and `$0/hr` idle sleep
 * [beneills/quantum](https://github.com/beneills/quantum) — Advanced Rust quantum computer simulator [<img src="https://api.travis-ci.org/beneills/quantum.svg?branch=master">](https://travis-ci.org/beneills/quantum)
 * [chromium/chromiumos/platform/crosvm](https://chromium.googlesource.com/chromiumos/platform/crosvm/) CrOSVM - Enables Chrome OS to run Linux apps inside a fast, sercure virtualized environment
 * [saurvs/hypervisor-rs](https://github.com/saurvs/hypervisor-rs) — Hardware-accelerated virtualization on OS X
