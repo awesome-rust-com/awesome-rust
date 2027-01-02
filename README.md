@@ -299,6 +299,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [MouseDrive/MouseDrive](https://github.com/MouseDrive/MouseDrive) — Mouse steering for sim racing: turns your mouse and keyboard into a virtual wheel and pedals (vJoy on Windows, uinput on Linux)
 * [netscanner](https://github.com/Chleba/netscanner) - TUI Network Scanner
 * [nushell/nushell](https://github.com/nushell/nushell) — A multiplatform, data oriented shell and a scripting language
+* [Ohannesburger/rgb4all](https://github.com/Ohannesburger/rgb4all) — Multi-vendor PC RGB, fan curve, and wireless peripheral controller daemon for Windows (with macOS beta) over direct USB HID, HID++ 2.0, NVAPI I2C, and signed PawnIO SMBus. [![CI](https://github.com/Ohannesburger/rgb4all/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ohannesburger/rgb4all/actions/workflows/ci.yml)
 * [Peltoche/lsd](https://github.com/Peltoche/lsd) — An ls with a lot of pretty colors and awesome icons [<img src="https://api.travis-ci.org/Peltoche/lsd.svg?branch=master">](https://travis-ci.org/Peltoche/lsd)
 * [picogeeks/blip](https://github.com/picogeeks/blip) — Lightweight internet speed test TUI and CLI with live braille trends, local SQLite history, VPN/interface detection, and Privacy Mode.
 * [pop-os/debrep](https://github.com/pop-os/debrepbuild) — APT repository tool for building and managing an APT repo
