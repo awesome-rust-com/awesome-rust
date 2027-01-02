@@ -335,6 +335,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 
 ### Utilities
 
+* [makeev/alphai-tui](https://github.com/makeev/alphai-tui) [[alphai-tui](https://crates.io/crates/alphai-tui)] — Terminal stock dashboard built on ratatui, with quotes, candlestick charts, scored news and SEC Form 4 insider filings.
 * [xgbtxy/ap](https://github.com/xgbtxy/ap) — Single-binary CLI and 37-tool stdio MCP server (`io.github.xgbtxy/ap`) for AI coding agents: Tree-sitter AST code navigation, hashline/AST patching, SQLite FTS5 log compression, 50-slot WAL undo, headless CDP browser QA, and Win32 Job Object sandboxing. [![CI](https://github.com/xgbtxy/ap/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xgbtxy/ap/actions/workflows/ci.yml)
 * [brycx/checkpwn](https://github.com/brycx/checkpwn) — A Have I Been Pwned (HIBP) command-line utility tool that lets you easily check for compromised accounts and passwords.
 * [crabbyfiles/crabbyfiles](https://github.com/crabbyfiles/crabbyfiles) — A pre-release cross-platform file explorer for Windows, Linux and macOS in pure Rust with its own UI engine.
