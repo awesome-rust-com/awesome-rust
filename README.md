@@ -349,6 +349,7 @@ See also [A comparison of operating systems written in Rust](https://github.com/
 * [Tabiew](https://github.com/shshemi/tabiew) — A lightweight TUI app to view and query CSV files.
 * [thanks-stars](https://github.com/Kenzo-Wada/thanks-stars) — CLI that stars the GitHub repositories your project depends on across multiple ecosystems.
 * [Tuckr](https://github.com/RaphGL/Tuckr) — A dotfile and symlink manager that requires no configuration, inspired by GNU Stow's approach.
+* [smresponsibilities/separately](https://github.com/smresponsibilities/separately) — CLI profile launcher that runs the same desktop app twice with separate logins via isolated profile directories and auditable YAML recipes. Most bundled recipes are untested; Microsoft Teams is unsupported.
 * [amar-laksh/workstation](https://github.com/amar-laksh/workstation) — A commandline tool to help you manage your workstation by distancing you from your screen, locking your screen when you aren't there among other things with OPENCV!
 * [aleshaleksey/AZDice](https://github.com/aleshaleksey/AZDice) — A dice roll success distribution generator for tabletop homebrewers. [<img src="https://api.travis-ci.org/aleshaleksey/AZDice.svg?branch=master">](https://travis-ci.org/aleshaleksey/AZDice)
 * [fcsonline/tmux-thumbs](https://github.com/fcsonline/tmux-thumbs) — A lightning fast version of tmux-fingers written in Rust, copy/pasting tmux like vimium/vimperator.
